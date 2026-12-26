@@ -15,37 +15,41 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F7F6F0">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
-<link rel="preload" href="assets/anna-lino.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/anna-lino.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Anna Lino';src:url(assets/anna-lino.woff2) format('woff2');font-display:swap}
-html{scroll-behavior:smooth}
+@font-face{font-family:'Anna Lino';src:url(/assets/anna-lino.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}
 body{margin:0}
 img{max-width:100%}
 a:focus-visible{outline:3px solid #276B40;outline-offset:3px}
+@media (max-width:1000px){.site-nav{order:3;flex-basis:100%}}
 </style>
 </head>
 <body>
 <div style="display: flex; flex-direction: column; min-height: 100vh; background: #F7F6F0; color: #1F2B23; font-family: 'Alegreya Sans', 'Trebuchet MS', sans-serif; font-size: 20px; line-height: 1.5; overflow: hidden">
 <p role="note" style="margin: 0; padding: clamp(18px, 2.5vw, 28px) clamp(20px, 5vw, 64px); background: #FFE08F; color: #1F2B23; border-bottom: 4px solid #276B40; font-size: clamp(19px, 2vw, 24px); font-weight: 500; line-height: 1.4; text-align: center; text-wrap: balance"><strong style="font-weight: 700">Work in progress:</strong> this site is still being built. A lot of the info is placeholder text written by AI, so please don't rely on it yet.</p>
-<div style="position: relative">
-<div aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; pointer-events: none"><img src="assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%)"><img src="assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%) scaleX(-1)"><img src="assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%)"><img src="assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%) scaleX(-1)"><img src="assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%)"><img src="assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%) scaleX(-1)"><img src="assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%)"></div>
-<header style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 24px clamp(20px, 5vw, 64px) 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
-<a href="#top" style="display: inline-flex; align-items: center; gap: 12px; min-height: 48px; font-family: 'Anna Lino', Georgia, serif; font-size: 30px; line-height: 1; color: #276B40; text-decoration: none"><img src="assets/hawthorn.png" alt="" style="width: 38px; height: auto; transform: rotate(-8deg)">Luke &amp; Anna</a>
-<nav aria-label="Sections" style="display: flex; flex-wrap: wrap; column-gap: 26px; font-size: 18px; font-weight: 500">
-<a href="#day" style="display: inline-flex; align-items: center; min-height: 44px; color: #1F2B23; text-decoration: none">The day</a>
-<a href="#travel" style="display: inline-flex; align-items: center; min-height: 44px; color: #1F2B23; text-decoration: none">Getting there</a>
-<a href="#stay" style="display: inline-flex; align-items: center; min-height: 44px; color: #1F2B23; text-decoration: none">Staying in Totnes</a>
-<a href="#know" style="display: inline-flex; align-items: center; min-height: 44px; color: #1F2B23; text-decoration: none">Good to know</a>
-<a href="#rsvp" style="display: inline-flex; align-items: center; min-height: 44px; color: #1F2B23; text-decoration: none">RSVP</a>
+<div style="position: relative; flex: 1 0 auto; display: flex; flex-direction: column; justify-content: space-between">
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; pointer-events: none"><img src="/assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%)"><img src="/assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%) scaleX(-1)"><img src="/assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%)"><img src="/assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%) scaleX(-1)"><img src="/assets/paper.jpg" alt="" style="display: block; position: relative; left: 50%; width: max(1400px, 100vw); max-width: none; height: max(1400px, 100vw); transform: translateX(-50%)"></div>
+<header style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 24px clamp(20px, 5vw, 64px) 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px">
+<a href="/" aria-current="page" style="display: inline-flex; align-items: center; gap: 12px; min-height: 48px; margin-right: auto; font-family: 'Anna Lino', Georgia, serif; font-size: 30px; line-height: 1; color: #276B40; text-decoration: none"><img src="/assets/hawthorn.png" alt="" style="width: 38px; height: auto; transform: rotate(-8deg)">Luke &amp; Anna</a>
+<nav class="site-nav" aria-label="Pages" style="display: flex; flex-wrap: wrap; column-gap: 26px; font-size: 19px; font-weight: 500">
+<a href="/the-day/" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: #1F2B23">The day</a>
+<a href="/travel/" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: #1F2B23">Travel and stay</a>
+<a href="/what-to-wear/" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: #1F2B23">What to wear</a>
+<a href="/faqs/" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: #1F2B23">FAQs</a>
+<a href="/gifts/" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: #1F2B23">Gifts</a>
 </nav>
+<a class="site-rsvp" href="/rsvp/" style="position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; box-sizing: border-box; color: #F7F6F0; font-size: 19px; font-weight: 700; line-height: 1.2; text-decoration: none"><img src="/assets/button-green.png" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%"><span style="position: relative">RSVP</span></a>
 </header>
-<section id="top" style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(24px, 4vw, 48px) clamp(20px, 5vw, 64px) clamp(40px, 6vw, 80px); display: flex; flex-wrap: wrap; align-items: center; gap: 32px clamp(32px, 6vw, 96px)">
-<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; padding-top: clamp(0px, 3vw, 40px)">
+<main style="position: relative; flex: 1 0 auto">
+<section style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(24px, 4vw, 48px) clamp(20px, 5vw, 64px) clamp(40px, 6vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 32px clamp(32px, 6vw, 96px)">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
 <p style="margin: 0; font-size: 24px; font-weight: 500; line-height: 1.3">We're getting married!</p>
 <h1 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(76px, 12vw, 156px); line-height: 0.92; color: #276B40"><span style="display: block">Luke</span> <span style="display: block">&amp; Anna</span></h1>
 <div style="display: flex; flex-direction: column; gap: 6px">
@@ -53,183 +57,82 @@ a:focus-visible{outline:3px solid #276B40;outline-offset:3px}
 <p style="margin: 0; font-size: 24px; font-weight: 500; line-height: 1.3">Dartington, Devon</p>
 </div>
 <p style="margin: 0; max-width: 24em; font-size: 21px">Hello! If you've come here from the invite, this is where all the info lives. Short version: we get married in the woods, eat lots in the village hall, then ceilidh till late. We very much hope you'll be there!</p>
-<a href="#rsvp" style="position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 62px; padding: 0 38px; box-sizing: border-box; color: #F7F6F0; font-size: 21px; font-weight: 700; line-height: 1.2; text-decoration: none"><img src="assets/button-green.png" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%"><span style="position: relative">RSVP by 28 February</span></a>
+<a href="/rsvp/" style="position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 62px; padding: 0 38px; box-sizing: border-box; color: #F7F6F0; font-size: 21px; font-weight: 700; line-height: 1.2; text-decoration: none"><img src="/assets/button-green.png" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%"><span style="position: relative">RSVP by 28 February</span></a>
 </div>
 <div aria-hidden="true" style="flex: 1 1 300px; max-width: 440px; position: relative; aspect-ratio: 420 / 520; margin: 0 auto">
-<img src="assets/hawthorn.png" alt="" style="position: absolute; left: 44%; top: 0%; width: 44%; height: auto; transform: rotate(10deg)">
-<img src="assets/oak.png" alt="" style="position: absolute; left: 0%; top: 26%; width: 56%; height: auto; transform: rotate(-32deg)">
-<img src="assets/ivy.png" alt="" style="position: absolute; left: 54%; top: 46%; width: 38%; height: auto; transform: rotate(16deg)">
-<img src="assets/hawthorn.png" alt="" style="position: absolute; left: 10%; top: 66%; width: 38%; height: auto; transform: scaleX(-1) rotate(-14deg)">
+<img src="/assets/hawthorn.png" alt="" style="position: absolute; left: 44%; top: 0%; width: 44%; height: auto; transform: rotate(10deg)">
+<img src="/assets/oak.png" alt="" style="position: absolute; left: 0%; top: 26%; width: 56%; height: auto; transform: rotate(-32deg)">
+<img src="/assets/ivy.png" alt="" style="position: absolute; left: 54%; top: 46%; width: 38%; height: auto; transform: rotate(16deg)">
+<img src="/assets/hawthorn.png" alt="" style="position: absolute; left: 10%; top: 66%; width: 38%; height: auto; transform: scaleX(-1) rotate(-14deg)">
 </div>
 </section>
 <div style="position: relative; container-type: inline-size">
-<img src="assets/bunting.png" alt="" style="display: block; width: 100%; height: max(calc(100cqw * 219 / 2400), min(calc(100cqw * 219 / 1200), max(0px, calc((640px - 100cqw) * 1000)))); object-fit: cover; object-position: left top">
+<img src="/assets/bunting.png" alt="" style="display: block; width: 100%; height: max(calc(100cqw * 219 / 2400), min(calc(100cqw * 219 / 1200), max(0px, calc((640px - 100cqw) * 1000)))); object-fit: cover; object-position: left top">
 </div>
-<section id="day" style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 7vw, 96px) clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px clamp(40px, 7vw, 112px)">
-<div aria-hidden="true" style="flex: 0 1 auto; width: clamp(200px, 28vw, 360px); padding-top: 8px">
-<img src="assets/date.png" alt="" style="display: block; width: 100%; height: auto">
-</div>
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<h2 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 76px); line-height: 1; color: #276B40">The day</h2>
-<p style="margin: 0; max-width: 32em; font-size: 21px">Here's roughly how Saturday will go. We'll be bouncing between the woods and the village hall, so wear shoes you can walk in (the Glade is all wood chip and tree roots).</p>
-<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 22px">
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #276B40">10:30</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Come to the Glade</span><span style="font-size: 19px; color: #4D5A50">Grab a spot on the benches in the woods</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #276B40">11:30</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">We get married!</span><span style="font-size: 19px; color: #4D5A50">In the Glade</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #276B40">12:30</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Drinks, hugs and photos</span><span style="font-size: 19px; color: #4D5A50">Still in the Glade</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #276B40">13:20</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Walk to the village hall together</span><span style="font-size: 19px; color: #4D5A50">A slow procession with us at the front, or hop on Bob the Bus</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #276B40">13:30</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Lunch and speeches</span><span style="font-size: 19px; color: #4D5A50">A big sharing feast in the village hall</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #276B40">16:00</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Back to the Glade</span><span style="font-size: 19px; color: #4D5A50">Lawn games and music in the woods</span></span>
-</li>
-</ol>
-<p style="margin: 0; font-size: 19px; color: #4D5A50">Then it's cake and the evening. More on that further down.</p>
-</div>
-</section>
-<section id="travel" style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 7vw, 96px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 76px); line-height: 1; color: #276B40">Getting there</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px 64px">
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px">
-<img src="assets/glade.png" alt="" aria-hidden="true" style="display: block; height: clamp(110px, 12vw, 156px); width: auto; max-width: 100%; margin-bottom: 12px">
-<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 1.1; color: #276B40">The Glade</h3>
-<p style="margin: 0; font-size: 20px; font-weight: 500"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Glade+Parsonage+Copse+Dartington" style="color: #276B40; text-underline-offset: 4px">Parsonage Copse, North Woods, Dartington</a></p>
-<p style="margin: 0; max-width: 26em; font-size: 19px; color: #4D5A50">Benches in the woods, a bar under the trees and a fire pit under a big parachute. This is where we get married.</p>
-</div>
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px">
-<img src="assets/village-hall.png" alt="" aria-hidden="true" style="display: block; height: clamp(110px, 12vw, 156px); width: auto; max-width: 100%; margin-bottom: 12px">
-<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 1.1; color: #276B40">Dartington Village Hall</h3>
-<p style="margin: 0; font-size: 20px; font-weight: 500"><a href="https://www.google.com/maps/search/?api=1&amp;query=Dartington+Village+Hall+TQ9+6HY" style="color: #276B40; text-underline-offset: 4px">Cott Road, Dartington, TQ9 6HY</a></p>
-<p style="margin: 0; max-width: 26em; font-size: 19px; color: #4D5A50">Wooden floor, high beams and paper lanterns. Lunch, speeches and the ceilidh all happen here.</p>
-</div>
-</div>
-<p style="margin: 0; max-width: 36em; font-size: 21px">They're a short walk apart, and Bob the Bus will be doing runs between them. Nearest train station is Totnes.</p>
-</section>
-<section id="stay" style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 7vw, 96px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px">
-<div style="flex: 1 1 520px; max-width: 760px; display: flex; flex-direction: column; gap: 20px">
-<h2 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 76px); line-height: 1; color: #276B40">Staying in Totnes</h2>
-<p style="margin: 0; font-size: 21px">Most of you will probably stay in Totnes. It's a lovely little town on the River Dart, about 2 miles from Dartington, with loads of independent shops, cafés and pubs (Luke grew up there and will tell you it's the best town in Devon). Dartington is smaller and quieter, but closer to everything.</p>
-</div>
-<img src="assets/oak.png" alt="" aria-hidden="true" style="display: block; width: clamp(120px, 14vw, 190px); height: auto; transform: rotate(-18deg); margin-bottom: 8px">
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px clamp(32px, 5vw, 72px)">
-<img src="assets/map.png" alt="Map of Dartington and Totnes. The Glade is in the woods at the top, with Dartington Village Hall a short walk south of it on Cott Road. Dartington Hall is to the east. Totnes is about 2 miles south-east, with Totnes station and the Royal Seven Stars by the River Dart." style="flex: 1 1 520px; min-width: 0; max-width: 760px; width: 100%; height: auto; display: block">
-<ul style="flex: 1 1 300px; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 20px">
-<li style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1; color: #276B40">The Glade</h3><span style="font-size: 19px; color: #4D5A50">Where we get married, in the North Woods.</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1; color: #276B40">Dartington Village Hall</h3><span style="font-size: 19px; color: #4D5A50">Lunch, speeches and the ceilidh.</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1; color: #276B40">Dartington Hall</h3><span style="font-size: 19px; color: #4D5A50">Hostel-style rooms and camping on the estate (their hotel rooms are for big group bookings only). <a href="https://www.dartington.org/stay" style="color: #276B40; font-weight: 500; text-underline-offset: 3px">Staying at Dartington</a></span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1; color: #276B40">Totnes</h3><span style="font-size: 19px; color: #4D5A50">B&amp;Bs, pubs, hotels and Airbnbs. <a href="https://www.visitdevon.co.uk/explore/cities-towns-and-villages/totnes/places-to-stay-in-totnes/" style="color: #276B40; font-weight: 500; text-underline-offset: 3px">Places to stay in Totnes</a></span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1; color: #276B40">Totnes station</h3><span style="font-size: 19px; color: #4D5A50">The nearest train station.</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px"><h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1; color: #276B40">Royal Seven Stars</h3><span style="font-size: 19px; color: #4D5A50">A hotel on The Plains in Totnes. The main bus stops are right outside.</span></li>
-</ul>
-</div>
-<p style="margin: 0; font-size: 21px"><a href="https://www.visittotnes.co.uk" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">More about Totnes</a></p>
-</section>
-<section id="know" style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 7vw, 96px) clamp(20px, 5vw, 64px) clamp(64px, 9vw, 120px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px clamp(40px, 6vw, 96px)">
-<div style="flex: 999 1 560px; max-width: 900px; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 76px); line-height: 1; color: #276B40">Good to know</h2>
+<section style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 7vw, 88px) clamp(20px, 5vw, 64px) clamp(40px, 6vw, 72px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px clamp(40px, 6vw, 96px)">
+<div style="flex: 999 1 560px; min-width: 0; max-width: 820px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5.4vw, 68px); line-height: 1; color: #276B40">All the details</h2>
 <div style="display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
+<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">When</h3>
+<div style="flex: 1 1 320px; min-width: 0; max-width: 34em; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 21px">Come to the Glade from 10:30am. We get married shortly after 11am, and it all wraps up by 11pm.</p>
+<p style="margin: 0; font-size: 21px"><a href="/the-day/" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">See the whole day</a></p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
+<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">Where</h3>
+<div style="flex: 1 1 320px; min-width: 0; max-width: 34em; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 21px"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Glade+Parsonage+Copse+Dartington" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">The Glade</a> (TQ9&nbsp;6NS), in the woods, then <a href="https://www.google.com/maps/search/?api=1&amp;query=Dartington+Village+Hall+TQ9+6HY" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">Dartington Village Hall</a> (TQ9&nbsp;6HY).</p>
+<p style="margin: 0; font-size: 21px"><a href="/travel/" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">Getting there and places to stay</a></p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
 <h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">What to wear</h3>
-<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-size: 21px">Smart, celebratory and comfortable.</p>
-<p style="margin: 0; font-size: 21px">We'd love you to wear something you already own, borrow or buy second-hand.</p>
-<p style="margin: 0; font-size: 21px">And shoes you can walk in, so you can enjoy the woods. The Glade is all wood chip and tree roots, so maybe not your spikiest heels.</p>
+<div style="flex: 1 1 320px; min-width: 0; max-width: 34em; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 21px">Smart, celebratory and comfortable, with shoes you can walk in the woods in.</p>
+<p style="margin: 0; font-size: 21px"><a href="/what-to-wear/" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">More on what to wear</a></p>
 </div>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
-<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">Food</h3>
-<p style="flex: 1 1 320px; margin: 0; font-size: 21px">Everything's veggie and loads of it is vegan. Tell us about any allergies when you RSVP.</p>
+<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">RSVP</h3>
+<div style="flex: 1 1 320px; min-width: 0; max-width: 34em; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 21px">By 28 February please, and tell us about any food or access needs.</p>
+<p style="margin: 0; font-size: 21px"><a href="/rsvp/" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">RSVP here</a></p>
 </div>
-<div id="gifts" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
 <h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">Gifts</h3>
-<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-size: 21px">Lots of you are travelling a long way or helping out in other ways, so having you there is all we ask for.</p>
-<p style="margin: 0; font-size: 21px">If you'd still like to give something, we're setting up a fundraiser for charities we give to ourselves. We'll pop the link here soon.</p>
+<div style="flex: 1 1 320px; min-width: 0; max-width: 34em; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 21px">Having you there is all we ask for. If you'd still like to give something, there's a fundraiser.</p>
+<p style="margin: 0; font-size: 21px"><a href="/gifts/" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">About gifts</a></p>
 </div>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
-<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">If it rains</h3>
-<p style="flex: 1 1 320px; margin: 0; font-size: 21px">Don't worry, we've got a plan B. Come whatever the forecast says. If plans change we'll text you, so please give us a mobile number when you RSVP.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px">
-<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">Questions</h3>
-<p style="flex: 1 1 320px; margin: 0; font-size: 21px">Message Sam or Harrison, our best men. Their numbers are on your invite.</p>
+<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40; flex: 0 0 200px">Anything else</h3>
+<div style="flex: 1 1 320px; min-width: 0; max-width: 34em; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 21px">Rain, food, kids, getting home and who to ask.</p>
+<p style="margin: 0; font-size: 21px"><a href="/faqs/" style="color: #276B40; font-weight: 500; text-underline-offset: 4px">Read the FAQs</a></p>
 </div>
 </div>
 </div>
-<div aria-hidden="true" style="flex: 1 1 260px; max-width: 360px; display: flex; align-items: flex-end; justify-content: center; gap: clamp(8px, 2vw, 24px)">
-<img src="assets/cornflower.png" alt="" style="display: block; height: calc(1.0 * clamp(200px, 22vw, 300px)); width: auto; transform: rotate(-3deg)">
-<img src="assets/cosmos.png" alt="" style="display: block; height: calc(0.92 * clamp(200px, 22vw, 300px)); width: auto; transform: rotate(2deg)">
-<img src="assets/cornflower-2.png" alt="" style="display: block; height: calc(0.8 * clamp(200px, 22vw, 300px)); width: auto; transform: rotate(4deg)">
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 28px; border-top: 3px solid #276B40">
+<h3 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: #276B40">Any news?</h3>
+<p style="margin: 0; font-size: 21px">Not yet. If anything changes, we'll put it here first.</p>
 </div>
+</div>
+<div aria-hidden="true" style="flex: 1 1 260px; max-width: 360px; display: flex; align-items: flex-end; justify-content: center; gap: clamp(8px, 2vw, 24px)"><img src="/assets/cornflower.png" alt="" style="display: block; min-width: 0; height: calc(1.0 * clamp(200px, 22vw, 300px)); width: auto; transform: rotate(-3deg)"><img src="/assets/cosmos.png" alt="" style="display: block; min-width: 0; height: calc(0.92 * clamp(200px, 22vw, 300px)); width: auto; transform: rotate(2deg)"><img src="/assets/cornflower-2.png" alt="" style="display: block; min-width: 0; height: calc(0.8 * clamp(200px, 22vw, 300px)); width: auto; transform: rotate(4deg)"></div>
 </section>
-<img src="assets/hills-dusk.png" alt="" style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 2400 / 900; min-height: 260px; object-fit: cover; object-position: center bottom; margin-bottom: -1px">
+</main>
+<img src="/assets/hills-dusk.png" alt="" style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 2400 / 900; min-height: 260px; object-fit: cover; object-position: center bottom; margin-bottom: -1px">
 </div>
-<section id="evening" style="flex: 1 0 auto; background: #1C2A4A; color: #F4F1E6">
-<img src="assets/fairy-lights.png" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 2400 / 360; min-height: 96px; object-fit: cover; object-position: center top">
-<div style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: clamp(16px, 3vw, 40px) clamp(20px, 5vw, 64px) clamp(56px, 8vw, 104px); display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<div style="position: relative; align-self: flex-start">
-<h2 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 76px); line-height: 1; color: #F4F1E6">The evening</h2>
-<img src="assets/star-3.png" alt="" aria-hidden="true" style="position: absolute; right: -64px; top: -26px; width: 34px; height: auto">
-<img src="assets/star-2.png" alt="" aria-hidden="true" style="position: absolute; right: -104px; top: 26px; width: 20px; height: auto; transform: rotate(18deg)">
-</div>
-<p style="margin: 0; max-width: 32em; font-size: 21px">At 5.30pm our evening guests join us at the Glade for cake. Then it's over to the village hall to dance.</p>
-<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 22px">
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #FFE08F">17:30</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Cake, cream tea and evening guests</span><span style="font-size: 19px; color: #C3CBDB">In the Glade</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #FFE08F">19:00</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Over to the village hall</span><span style="font-size: 19px; color: #C3CBDB">Bob the Bus will be doing runs</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #FFE08F">20:00</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Ceilidh!</span><span style="font-size: 19px; color: #C3CBDB">Live band and a caller, so nobody needs to know the steps. Food to keep you going, too.</span></span>
-</li>
-<li style="display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 24px; align-items: baseline">
-<span style="font-family: 'Anna Lino', Georgia, serif; font-size: 34px; line-height: 1; color: #FFE08F">23:00</span>
-<span style="display: flex; flex-direction: column"><span style="font-size: 22px; font-weight: 700; line-height: 1.3">Home time</span><span style="font-size: 19px; color: #C3CBDB">Book a taxi ahead if you can, they're rare round here late at night</span></span>
-</li>
-</ol>
-</div>
-<div aria-hidden="true" style="flex: 1 1 200px; display: flex; justify-content: center"><div style="position: relative; width: clamp(180px, 24vw, 300px); aspect-ratio: 1 / 1">
-<img src="assets/moon.png" alt="" style="position: absolute; left: 22%; top: 20%; width: 58%; height: auto; transform: rotate(-8deg)">
-</div>
-</div>
-</div>
-<div id="rsvp" style="width: 100%; max-width: 880px; margin: 0 auto; box-sizing: border-box; padding: clamp(32px, 5vw, 64px) clamp(20px, 5vw, 64px) clamp(64px, 9vw, 112px); display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
-<div aria-hidden="true" style="position: relative">
-<img src="assets/rings.png" alt="" style="display: block; width: clamp(120px, 13vw, 168px); height: auto">
-<img src="assets/star-1.png" alt="" style="position: absolute; left: -96px; top: 6px; width: 26px; height: auto; transform: rotate(-12deg)">
-<img src="assets/star-2.png" alt="" style="position: absolute; right: -84px; top: 48px; width: 18px; height: auto">
-</div>
-<h2 style="margin: 0; font-family: 'Anna Lino', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 76px); line-height: 1; color: #F4F1E6">Can you come?</h2>
-<p style="margin: 0; max-width: 30em; font-size: 21px">Let us know by 28 February. Tell us about any food or access needs too, and give us a mobile number so we can reach you if the weather changes our plans.</p>
-<a href="#rsvp" style="position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 62px; padding: 0 38px; box-sizing: border-box; color: #1C2A4A; font-size: 21px; font-weight: 700; line-height: 1.2; text-decoration: none; min-width: 200px"><img src="assets/button-gold.png" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%"><span style="position: relative">RSVP</span></a>
-</div>
-<footer style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 24px clamp(20px, 5vw, 64px) 44px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; font-size: 18px; color: #C3CBDB">
-<p style="margin: 0; display: flex; align-items: center; gap: 12px; font-family: 'Anna Lino', Georgia, serif; font-size: 26px; line-height: 1.2; color: #F4F1E6"><img src="assets/hawthorn-cream.png" alt="" aria-hidden="true" style="width: 34px; height: auto; transform: rotate(-10deg)">Much love, Luke &amp; Anna xx</p>
-<p style="margin: 0; max-width: 30em">Questions? Message Sam or Harrison, our best men (their numbers are on your invite). They know everything, or will find out.</p>
+<div style="background: #1C2A4A; color: #F4F1E6">
+<img src="/assets/fairy-lights.png" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 2400 / 360; min-height: 96px; object-fit: cover; object-position: center top">
+<footer style="position: relative; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 8px clamp(20px, 5vw, 64px) 52px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; font-size: 19px; color: #C3CBDB">
+<p style="margin: 0; display: flex; align-items: center; gap: 12px; font-family: 'Anna Lino', Georgia, serif; font-size: clamp(23px, 6.6vw, 30px); line-height: 1.2; white-space: nowrap; color: #F4F1E6"><img src="/assets/hawthorn-cream.png" alt="" style="width: 38px; height: auto; transform: rotate(-10deg)">Much love, Luke &amp; Anna xx</p>
+<p style="margin: 0; flex: 1 1 340px; max-width: 34em">Got a question? Pop it in your RSVP. After that, message our best men: Sam on <a href="tel:+447593638535" style="color: #F4F1E6; font-weight: 700; text-underline-offset: 4px; white-space: nowrap">07593 638535</a> or Harrison on <a href="tel:+447939125570" style="color: #F4F1E6; font-weight: 700; text-underline-offset: 4px; white-space: nowrap">07939 125570</a>.</p>
 </footer>
-</section>
+</div>
 </div>
 </body>
 </html>
